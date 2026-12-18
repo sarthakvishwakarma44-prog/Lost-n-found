@@ -1,0 +1,8 @@
+.rightcontainer {
+  display: flex;
+  justify-content: flex-end;
+}
+.statechoose28 {
+  width: 200px;
+  background-color: lightblue;
+}
