@@ -3,12 +3,14 @@
 }
 .statechoose28 {
   text-align: center;
+  margin-top: 10px;
 }
 html {
   scroll-behavior: smooth;
 }
 h1 {
   text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 h2 {
   text-align: center;
@@ -28,6 +30,8 @@ button {
   background-color: black;
   width: 500px;
   height: 50px;
+  border-radius: 10px;
+  font-family: 'Times New Roman', Times, serif;
 }
 .batoto {
   background-color: #1e293b;
@@ -38,7 +42,12 @@ button {
   z-index: 1000;
   width: 100px;
   height: 50px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 h4 {
   text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.unionterritories {
+  margin-top: 10px;
 }
