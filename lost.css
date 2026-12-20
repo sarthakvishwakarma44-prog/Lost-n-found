@@ -1,0 +1,30 @@
+.itemdetail {
+    width: 500px;
+    text-align: center;
+    margin-top: 10px;
+}
+.info-box {
+    text-align: center;
+}
+.email {
+    text-align: center;
+}
+body {
+  background-image: url("https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  margin: 0;
+  min-height: 100vh;
+}
+h1{
+    text-align: center;
+}
+h4 {
+    text-align: center;
+}
+.address {
+    margin-top: 10px;
+    text-align: center;
+}
