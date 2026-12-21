@@ -8,6 +8,15 @@
 <h1>About my idea</h1>
 <p><h4>Before some days, i lost my item and that time i was thinking that many people lost there item when they go outside the home, and for the solution of this is this website. If the other person found that item then it could be inform the other person who lost it and that time i started building this project.</h4></p>
 <hr>
+<h1>Screenshots</h1>
+<img width="1896" height="857" alt="image" src="https://github.com/user-attachments/assets/d1832a62-e757-407c-a13b-330910a09c38" />
+<hr>
+<img width="1897" height="850" alt="image" src="https://github.com/user-attachments/assets/3705126a-0122-4100-b2c5-f09bfd4f369b" />
+<hr>
+<img width="1881" height="852" alt="image" src="https://github.com/user-attachments/assets/efa5f8d2-8607-4bf1-9c39-4472939ddfaf" />
+<hr>
+<img width="1896" height="860" alt="image" src="https://github.com/user-attachments/assets/fa402840-05ec-4f96-b0a6-43da8cef2217" />
+<hr>
 <h1>Features</h1>
 <ul>
   <li>Easy to use</li>
