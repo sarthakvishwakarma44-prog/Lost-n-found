@@ -29,7 +29,7 @@
 <p><h4>Nothing hard, First open a web browser (such as chrome, edge, and more) and open the link https://sarthakvishwakarma44-prog.github.io/Lost-n-found/ then start using it.</h4></p>
 <hr>
 <h1>Ai decleration-</h1>
-<p><h4>Used to write found.js and lost.js</h4></p>
+<p><h4>Honestly, I used to write found.js and lost.js and some last lines of found.css</h4></p>
 <hr>
 <h1>Problem i Faced</h1>
 <p><h4>I have faced no problem yet, everything was easy but only writing the states name was few frustrating but everything was easy yet.</h4></p>
