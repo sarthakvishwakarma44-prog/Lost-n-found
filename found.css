@@ -51,3 +51,36 @@ h4 {
 .unionterritories {
   margin-top: 10px;
 }
+
+.items-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    padding: 15px;
+}
+
+.item-card {
+    background: white;
+    color: black;
+    width: 300px;
+    max-width: 90%;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    overflow-wrap: anywhere;
+}
+
+.item-card h3 {
+    color: #641031;
+    margin-top: 0;
+}
+
+.item-card p {
+    font-family: Arial, sans-serif;
+}
+
+.item-card small {
+    color: #666;
+}
