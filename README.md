@@ -31,6 +31,22 @@
 <h1>Ai decleration-</h1>
 <p><h4>Honestly, I used to write found.js and lost.js and some last lines of found.css</h4></p>
 <hr>
+<h1>So what is my actual coding time.</h1>
+<p><h4>So Honestly, i used ai to write JavaScript and so and also i write some few lines of found.css so my actual time will be</h4></p>
+<p><h4>In html (fully handwritten, no use of ai)</h4></p>
+<img width="1482" height="737" alt="{12ABD5F6-65A1-42C9-906C-BE2085EDCDBC}" src="https://github.com/user-attachments/assets/ae1c3e8d-fef9-4b4e-a34b-fb0889727ab9" />
+<hr>
+<p><h4>Some use of AI at last line so about 5 min using AI</h4></p>
+<img width="1485" height="429" alt="{2D4FECEF-8589-484A-A91A-D6C685B91092}" src="https://github.com/user-attachments/assets/5ba50144-12fc-41bc-ba81-97422333a68e" />
+55-5min = 50 (actual coding time by my hand and no use of ai)
+<hr>
+<p><h4>And is js (fully AI)</h4></p>
+<img width="619" height="453" alt="{C1B14AF0-FAC1-4AD5-879B-AB23C4D22EAD}" src="https://github.com/user-attachments/assets/44107389-f996-40f0-bbe8-da1031e3a706" />
+<p><h4>14 min taken and the whole 14 min was AI written.</h4></p>
+<hr>
+<p><h4>So my actual time to write code by my hand = 3 hr 48 min (2 hr 48 min +50 min =3 hr 48 min)</h4></p>
+<p><h4>And using AI i write about 19 min of other codes</h4></p>
+<hr>
 <h1>Problem i Faced</h1>
 <p><h4>I have faced no problem yet, everything was easy but only writing the states name was few frustrating but everything was easy yet.</h4></p>
 <hr>
