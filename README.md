@@ -15,7 +15,7 @@
 <hr>
 <img width="1881" height="852" alt="image" src="https://github.com/user-attachments/assets/efa5f8d2-8607-4bf1-9c39-4472939ddfaf" />
 <hr>
-<img width="1896" height="860" alt="image" src="https://github.com/user-attachments/assets/fa402840-05ec-4f96-b0a6-43da8cef2217" />
+<img width="1892" height="797" alt="{B12EE670-01FD-4CB7-BCB1-8E28A30AB12B}" src="https://github.com/user-attachments/assets/caf2617d-44d3-49df-a7a6-7ed816815f3e" />
 <hr>
 <h1>Features</h1>
 <ul>
