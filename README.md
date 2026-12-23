@@ -47,6 +47,8 @@
 <p><h4>So my actual time to write code by my hand = 3 hr 48 min (2 hr 48 min +50 min =3 hr 48 min)</h4></p>
 <p><h4>And using AI i write about 19 min of other codes</h4></p>
 <hr>
+<p><h4>And for more info check commit history.</h4></p>
+<hr>
 <h1>Problem i Faced</h1>
 <p><h4>I have faced no problem yet, everything was easy but only writing the states name was few frustrating but everything was easy yet.</h4></p>
 <hr>
